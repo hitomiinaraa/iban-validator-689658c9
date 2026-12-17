@@ -1,4 +1,5 @@
 // Bulk IBAN checksum check, one pass over the raw bytes.
+// Verdicts go out as raw bytes, so each record avoids building a string.
 //
 // Each input line is judged after spaces are dropped and letters are
 // folded to upper case. Instead of building that cleaned string, the
